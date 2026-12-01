@@ -1,9 +1,9 @@
 # myopenwrt - Auto-generated Clash Config
-# Generated: 2026-12-01 02:24:55
+# Generated: 2026-12-01 23:01:58
 # Nodes: 50 | Pool: 777 nodes (资源库累积+每周复检) | Pool updated: 2026-12-01 02:20:04
 
 proxies:
-  - name: 防范境外势力渗透
+  - name: "防范境外势力渗透"
     type: vmess
     server: 127.0.0.53
     port: 80
@@ -11,13 +11,13 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: 🇩🇪DE_125|1.1MB/s|A004-260618 [62b5de7397e9]
+  - name: "🇩🇪DE_125|1.1MB/s|A004-260618 [62b5de7397e9]"
     type: vless
     server: 172.64.229.129
     port: 2052
     uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
     udp: true
-  - name: 🇫🇷FR_64|506KB/s|M003-260806 [03be49038c69]
+  - name: "🇫🇷FR_64|506KB/s|M003-260806 [03be49038c69]"
     type: vless
     server: saas.sin.fan
     port: 2053
@@ -25,7 +25,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_83|1.8MB/s|K001-260618 [212adaece96b]
+  - name: "🇫🇷FR_83|1.8MB/s|K001-260618 [212adaece96b]"
     type: vless
     server: saas.sin.fan
     port: 443
@@ -33,7 +33,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]
+  - name: "🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]"
     type: vless
     server: wangcai.cf.877774.xyz
     port: 443
@@ -41,12 +41,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇭🇰HK_66|612KB/s|P002-260618 [a3de63191023]
+  - name: "🇭🇰HK_66|612KB/s|P002-260618 [a3de63191023]"
     type: http
     server: 119.28.24.235
     port: 3128
+    tls: true
     udp: true
-  - name: 🇯🇵JP_35|424KB/s|T001-260618 [11ceed78d4ea]
+  - name: "🇯🇵JP_35|424KB/s|T001-260618 [11ceed78d4ea]"
     type: vless
     server: 64.204.49.68
     port: 443
@@ -54,13 +55,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇸🇬SG_135|747KB/s|F003-260618 [0bb16df00e96]
+  - name: "🇸🇬SG_135|747KB/s|F003-260618 [0bb16df00e96]"
     type: trojan
     server: 3456f1.cloudflare.182682.xyz
     port: 443
     password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
     udp: true
-  - name: 🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]
+  - name: "🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]"
     type: vless
     server: guessable-turnpikes.cdn-content.com
     port: 443
@@ -68,17 +69,19 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇰🇷KR_36|374KB/s|R002-260618 [569dc8994b2c]
+  - name: "🇰🇷KR_36|374KB/s|R002-260618 [569dc8994b2c]"
     type: socks5
     server: 183.106.215.208
     port: 1080
     udp: true
-  - name: ❓Other_8|309KB/s|R002-260618 [01246ba37aaa]
+  - name: "❓Other_8|309KB/s|R002-260618 [01246ba37aaa]"
     type: socks5
     server: 121.169.46.116
     port: 1090
+    username: VDJjbE0wUWxNMFE2Og
+    password: VDJjbE0wUWxNMFE2Og
     udp: true
-  - name: 🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]
+  - name: "🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]"
     type: vless
     server: saas.sin.fan
     port: 2096
@@ -86,7 +89,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]
+  - name: "🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]"
     type: vless
     server: saas.sin.fan
     port: 2087
@@ -94,7 +97,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]
+  - name: "🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]"
     type: vmess
     server: 172.64.155.209
     port: 8443
@@ -103,7 +106,7 @@ proxies:
     cipher: auto
     tls: true
     udp: true
-  - name: 🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]
+  - name: "🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]"
     type: vless
     server: 172.64.156.230
     port: 443
@@ -111,7 +114,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]
+  - name: "🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]"
     type: vless
     server: 104.18.41.190
     port: 443
@@ -119,7 +122,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_169|3.8MB/s [96a1d99bf50d]
+  - name: "🇫🇷FR_169|3.8MB/s [96a1d99bf50d]"
     type: vless
     server: 188.164.248.67
     port: 443
@@ -127,7 +130,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]
+  - name: "🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]"
     type: vless
     server: 172.64.146.66
     port: 443
@@ -135,7 +138,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]
+  - name: "🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]"
     type: vless
     server: 172.64.147.154
     port: 443
@@ -143,7 +146,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]
+  - name: "🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]"
     type: vless
     server: 8.39.125.64
     port: 443
@@ -151,7 +154,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]
+  - name: "🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]"
     type: vless
     server: 172.64.150.248
     port: 443
@@ -159,13 +162,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]
+  - name: "🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]"
     type: trojan
     server: 104.18.35.86
     port: 8443
     password: trojan
     udp: true
-  - name: 🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]
+  - name: "🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]"
     type: vless
     server: 104.18.33.141
     port: 443
@@ -173,7 +176,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]
+  - name: "🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]"
     type: vless
     server: 172.64.149.65
     port: 443
@@ -181,7 +184,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]
+  - name: "🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]"
     type: vless
     server: 172.64.149.1
     port: 443
@@ -189,7 +192,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]
+  - name: "🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]"
     type: vless
     server: 172.64.145.94
     port: 443
@@ -197,7 +200,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]
+  - name: "🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]"
     type: vless
     server: 104.18.47.161
     port: 443
@@ -205,19 +208,19 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇭🇰HK_100|499KB/s|F003-260618 [5789df12c2ba]
+  - name: "🇭🇰HK_100|499KB/s|F003-260618 [5789df12c2ba]"
     type: trojan
     server: 56e1f.cloudflare.182682.xyz
     port: 443
     password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
     udp: true
-  - name: 🇩🇪DE_112|283KB/s|A004-260618 [6a403ad82ed8]
+  - name: "🇩🇪DE_112|283KB/s|A004-260618 [6a403ad82ed8]"
     type: vless
     server: 172.64.150.43
     port: 2052
     uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
     udp: true
-  - name: ❓Other_14|610KB/s|M003-260806 [eb83a87782eb]
+  - name: "❓Other_14|610KB/s|M003-260806 [eb83a87782eb]"
     type: vless
     server: 104.18.34.16
     port: 443
@@ -225,7 +228,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]
+  - name: "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]"
     type: vless
     server: 8.35.211.188
     port: 8443
@@ -233,7 +236,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]
+  - name: "🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]"
     type: vless
     server: 104.18.45.236
     port: 2096
@@ -241,13 +244,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]
+  - name: "🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]"
     type: trojan
     server: 104.18.35.86
     port: 2096
     password: 123456
     udp: true
-  - name: 🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]
+  - name: "🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]"
     type: vless
     server: 172.64.154.113
     port: 8443
@@ -255,13 +258,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]
+  - name: "🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]"
     type: trojan
     server: 44tgt5.cloudflare.182682.xyz
     port: 443
     password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
     udp: true
-  - name: 🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]
+  - name: "🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]"
     type: vless
     server: 172.64.144.198
     port: 443
@@ -269,7 +272,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]
+  - name: "🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]"
     type: vless
     server: 172.64.155.209
     port: 8443
@@ -277,7 +280,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇬🇧GB_77|262KB/s|M003-260806 [9c60f6003085]
+  - name: "🇬🇧GB_77|262KB/s|M003-260806 [9c60f6003085]"
     type: vless
     server: 104.18.32.47
     port: 443
@@ -285,7 +288,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]
+  - name: "🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]"
     type: vless
     server: 172.64.153.205
     port: 2087
@@ -293,7 +296,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]
+  - name: "🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]"
     type: vless
     server: 651feae6.cloudflare.182682.xyz
     port: 443
@@ -301,13 +304,13 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_177|1.2MB/s|A001-260618 [ec695d4f1ee4]
+  - name: "🇫🇷FR_177|1.2MB/s|A001-260618 [ec695d4f1ee4]"
     type: trojan
     server: www.wto.org
     port: 8443
     password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
     udp: true
-  - name: 🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]
+  - name: "🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]"
     type: vless
     server: www.vmware.com
     port: 2087
@@ -315,7 +318,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]
+  - name: "🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]"
     type: vless
     server: epam.com
     port: 443
@@ -323,7 +326,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]
+  - name: "🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]"
     type: vless
     server: 172.64.155.209
     port: 443
@@ -331,7 +334,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]
+  - name: "🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]"
     type: vless
     server: cf.008500.xyz
     port: 443
@@ -339,7 +342,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]
+  - name: "🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]"
     type: vless
     server: www.shopify.com
     port: 2083
@@ -347,7 +350,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇫🇷FR_79|1.2MB/s|M003-260806 [bafbf373e7ae]
+  - name: "🇫🇷FR_79|1.2MB/s|M003-260806 [bafbf373e7ae]"
     type: vless
     server: leviko-us6278.shopingggg.ir
     port: 8443
@@ -355,7 +358,7 @@ proxies:
     tls: true
     client-fingerprint: chrome
     udp: true
-  - name: 🇺🇸US_419|126KB/s|Q001-260618 [2b2abdc6f2d1]
+  - name: "🇺🇸US_419|126KB/s|Q001-260618 [2b2abdc6f2d1]"
     type: vmess
     server: cf.090227.xyz
     port: 443
@@ -364,14 +367,14 @@ proxies:
     cipher: auto
     tls: true
     udp: true
-  - name: 🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]
+  - name: "🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]"
     type: ss
     server: waic.pro.main.sys-metric-report.com
     port: 28014
     cipher: chacha20-ietf-poly1305
     password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
     udp: true
-  - name: 🇦🇪_阿拉伯联合酋长国
+  - name: "🇦🇪_阿拉伯联合酋长国"
     type: vless
     server: 151.241.128.146
     port: 4430
