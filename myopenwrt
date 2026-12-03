@@ -1,6 +1,6 @@
 # myopenwrt - Auto-generated Clash Config
-# Generated: 2026-12-02 01:40:40
-# Nodes: 50 | Pool: 829 nodes (资源库累积+每周复检) | Pool updated: 2026-12-02 01:40:40
+# Generated: 2026-12-04 02:11:29
+# Nodes: 50 | Pool: 1605 nodes (资源库累积+每周复检) | Pool updated: 2026-12-04 02:11:28
 
 proxies:
   - name: "防范境外势力渗透"
@@ -11,385 +11,372 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: "香港"
+  - name: "🇫🇷FR_63|990KB/s|F003-260618 [125302a6243b]"
+    type: vless
+    server: 138.124.70.41
+    port: 14430
+    uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+    udp: true
+  - name: "🇺🇸US_210|1.1MB/s|K001-260618 [1470d718aa9c]"
     type: vmess
-    server: 85.137.247.54
-    port: 18565
-    uuid: 853a251f-de85-40cc-84a6-ab8748c7258c
-    alterId: 0
-    cipher: auto
-    udp: true
-  - name: "D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_639f409e"
-    type: vless
-    server: ghosts-spasm.quick-cdn.net
-    port: 443
-    uuid: 5f3b1a7b-ed44-4f24-af65-8583c8d2664b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_60|1.2MB/s|A001-260618 [d1a28986a58e]"
-    type: vless
-    server: saas.sin.fan
-    port: 8443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "香港 (2)"
-    type: vless
-    server: 107.149.82.48
-    port: 443
-    uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
-    tls: true
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
-      short-id: ffd2b2c83602c884
-    udp: true
-  - name: "香港 (6)"
-    type: vless
-    server: 43.255.156.18
-    port: 8443
-    uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇰🇷KR_6|455KB/s|R002-260618 [08a8f2288c56]"
-    type: http
-    server: 152.69.230.221
-    port: 443
-    tls: true
-    udp: true
-  - name: "🇺🇸US_600|785KB/s|F003-260618 [582dd38e0e8d]"
-    type: trojan
-    server: 56y1r.cf.877774.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-  - name: "🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]"
-    type: vless
-    server: saas.sin.fan
-    port: 2087
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]"
-    type: vless
-    server: wangcai.cf.877774.xyz
-    port: 443
-    uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "美国 (9)"
-    type: trojan
-    server: sclass-01.catcat321.com
-    port: 20041
-    password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-    tls: true
-    udp: true
-  - name: "🇰🇷KR_37|496KB/s|S001-260618 [6732fb1e09ef]"
-    type: socks5
-    server: 59.11.209.162
-    port: 1080
-    udp: true
-  - name: "🇺🇸_美国 (3) (2)"
-    type: trojan
-    server: bestcdn2.868863.xyz
-    port: 2096
-    password: 95d70665-082d-408c-9f18-cfde061e1685
-    tls: true
-    udp: true
-  - name: "🇯🇵JP_81|336KB/s|F003-260618 [fc653d43f7fd]"
-    type: vless
-    server: jl78lp.cf.877774.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]"
-    type: vless
-    server: guessable-turnpikes.cdn-content.com
-    port: 443
-    uuid: bad0e4b1-d24c-4f5c-91e1-d30d6e252225
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]"
-    type: vmess
-    server: 172.64.155.209
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    server: 38.22.17.64
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     udp: true
-  - name: "🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]"
-    type: vless
-    server: 172.64.153.205
-    port: 2087
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]"
-    type: vless
-    server: 172.64.146.66
-    port: 443
-    uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]"
-    type: vless
-    server: 172.64.147.154
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇺🇸_US_美国_IPV4 (8)"
-    type: vmess
-    server: 104.18.42.163
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    udp: true
-  - name: "🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]"
-    type: vless
-    server: 172.64.155.209
-    port: 8443
-    uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]"
-    type: vless
-    server: 8.35.211.188
-    port: 8443
-    uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]"
-    type: vless
-    server: 104.18.41.190
-    port: 443
-    uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_169|3.8MB/s [96a1d99bf50d]"
-    type: vless
-    server: 188.164.248.67
-    port: 443
-    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]"
-    type: vless
-    server: 8.39.125.64
-    port: 443
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]"
-    type: vless
-    server: 172.64.150.248
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]"
-    type: vless
-    server: 172.64.149.1
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "@DeltaKroneckerGithub_3021_IPV4"
-    type: vmess
-    server: 172.64.145.93
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    udp: true
-  - name: "🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]"
-    type: vless
-    server: 172.64.145.94
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]"
-    type: vless
-    server: 104.18.47.161
-    port: 443
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]"
-    type: vless
-    server: saas.sin.fan
-    port: 2096
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]"
-    type: vless
-    server: 172.64.155.209
-    port: 443
-    uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]"
-    type: vless
-    server: 172.64.154.113
-    port: 8443
-    uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]"
-    type: vless
-    server: www.shopify.com
-    port: 2083
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]"
-    type: vless
-    server: 104.18.45.236
-    port: 2096
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]"
-    type: vless
-    server: 104.18.33.141
-    port: 443
-    uuid: 0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]"
-    type: vless
-    server: epam.com
-    port: 443
-    uuid: af51de90-852d-4eb6-a0c3-9ecca170385e
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]"
-    type: vless
-    server: 172.64.149.65
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]"
-    type: vless
-    server: 651feae6.cloudflare.182682.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "❓Other_14|610KB/s|M003-260806 [eb83a87782eb]"
-    type: vless
-    server: 104.18.34.16
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]"
-    type: vless
-    server: cf.008500.xyz
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]"
-    type: trojan
-    server: 44tgt5.cloudflare.182682.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-  - name: "🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]"
-    type: vless
-    server: 172.64.156.230
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]"
-    type: vless
-    server: 172.64.144.198
-    port: 443
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇯🇵JP_80|461KB/s|F003-260618 [29269b3f8bd2]"
-    type: vless
-    server: 6e5f16.cloudflare.182682.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]"
-    type: vless
-    server: www.vmware.com
-    port: 2087
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    tls: true
-    client-fingerprint: chrome
-    udp: true
-  - name: "🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]"
-    type: trojan
-    server: 104.18.35.86
-    port: 2096
-    password: 123456
-    udp: true
-  - name: "🇭🇰HK_2|4.4MB/s"
-    type: vmess
-    server: m.cnmjin.net
-    port: 16622
-    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-    alterId: 0
-    cipher: auto
-    udp: true
-  - name: "🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]"
+  - name: "🇵🇱PL_9|2.3MB/s|A004-260618 [147183be093b]"
     type: ss
-    server: waic.pro.main.sys-metric-report.com
-    port: 28014
-    cipher: chacha20-ietf-poly1305
-    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+    server: 217.30.10.44
+    port: 9042
+    cipher: aes-256-cfb
+    password: S7KwUu7yBy58S3Ga
     udp: true
-  - name: "🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]"
+  - name: "🇵🇱PL_10|2.3MB/s|A004-260618 [147f2504f722]"
+    type: ss
+    server: 217.30.10.44
+    port: 9095
+    cipher: aes-256-cfb
+    password: N7j3pdTYkKmsy8CR
+    udp: true
+  - name: "🇳🇱NL_46|7.7MB/s|A003-260618 [14d994c4b1df]"
+    type: ss
+    server: 82.38.31.47
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "🇫🇮FI_1|362KB/s|S004-260618 [153529a4ec05]"
+    type: vmess
+    server: 185.212.149.7
+    port: 52080
+    uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇧🇬BG_8|1.3MB/s|A004-260618 [158ce6b774cf]"
+    type: ss
+    server: 213.183.63.60
+    port: 9064
+    cipher: aes-256-cfb
+    password: cp8pRSUAyLhTfVWH
+    udp: true
+  - name: "🇳🇱NL_133|4.4MB/s|B007-260618 [169de4f1955c]"
+    type: vmess
+    server: 209.38.42.238
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇳🇱NL_116|3.2MB/s|M003-260806 [16acd5085652]"
+    type: ss
+    server: 151.241.19.29
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "🇺🇸US_68|1.8MB/s|A004-260618 [16f4c5e97fb4]"
+    type: ss
+    server: 45.86.51.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "🇯🇵JP_26|238KB/s|M003-260806 [16faf0f42192]"
+    type: vless
+    server: 43.156.62.218
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    tls: true
+    client-fingerprint: unsafe
+    udp: true
+  - name: "🇫🇷FR_66|2.2MB/s|B007-260618 [16fbc660c2c2]"
+    type: vless
+    server: 88.151.197.87
+    port: 2025
+    uuid: 1697852e-cd5c-472d-b377-0def0f301d98
+    udp: true
+  - name: "🇺🇸US_399|960KB/s|K001-260618 [1748c0177ca3]"
+    type: vmess
+    server: 162.251.62.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇳🇱NL_117|3.4MB/s|B007-260618 [17d40f4e692d]"
+    type: vless
+    server: 94.241.172.107
+    port: 443
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    tls: true
+    client-fingerprint: chrome
+    udp: true
+  - name: "🇺🇸US_238|1.2MB/s|A004-260618 [18341515ef8e]"
+    type: vmess
+    server: 38.91.107.49
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇧🇬BG_2|2.6MB/s|A004-260618 [19fba271d84f]"
+    type: ss
+    server: 213.183.63.60
+    port: 9028
+    cipher: aes-256-cfb
+    password: 9eeJ2fwnZA5Fxgz8
+    udp: true
+  - name: "🇳🇱NL_99|84KB/s|B007-260618 [1b14feb3c364]"
+    type: ss
+    server: news.bushyjenz.cyou
+    port: 42878
+    cipher: chacha20-ietf-poly1305
+    password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+    udp: true
+  - name: "🇺🇸US_44|856KB/s|A004-260618 [1b7912caedd7]"
+    type: vmess
+    server: 84.17.41.2
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇫🇷FR_62|3.5MB/s|K001-260618 [1c272896dc0a]"
+    type: vmess
+    server: 172.99.189.239
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇨🇦CA_10|1.4MB/s|A004-260618 [1c6aadddc109]"
+    type: vmess
+    server: 23.162.200.198
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇺🇸US_520|1.6MB/s|M003-260806 [1cdac274ece2]"
+    type: ss
+    server: 64.42.181.98
+    port: 12992
+    cipher: aes-128-gcm
+    password: dbf6a2305d0c50e7217ff13513c20a4b
+    udp: true
+  - name: "🇺🇸US_226|1.1MB/s|K001-260618 [1e4238ca5cf9]"
+    type: vmess
+    server: 67.220.74.197
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇺🇸US_49|394KB/s|R002-260618 [1ebc3aabf01f]"
+    type: http
+    server: kimberlymilano.icu
+    port: 443
+    tls: true
+    udp: true
+  - name: "🇳🇱NL_53|6.9MB/s|A004-260618 [1f63e37341ce]"
+    type: ss
+    server: 193.29.139.235
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "🇩🇪DE_46|1.3MB/s|B007-260618 [1f82b6bffd55]"
+    type: vless
+    server: 179.253.80.175
+    port: 4443
+    uuid: a35c508f-4d5d-4531-842e-6e9d43c762c0
+    tls: true
+    client-fingerprint: chrome
+    udp: true
+  - name: "🇺🇸US_177|1.1MB/s|A001-260618 [1fae46468fbb]"
     type: trojan
-    server: 104.18.35.86
+    server: 66.23.203.21
+    port: 59689
+    password: ae7eb4dwyaz25pxwgq59
+    udp: true
+  - name: "🇳🇱NL_150|758KB/s|M003-260806 [1fb265b9ab6e]"
+    type: vless
+    server: fr-free.fastestrelay.com
+    port: 443
+    uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+    tls: true
+    client-fingerprint: chrome
+    udp: true
+  - name: "🇺🇸US_66|1.7MB/s|A004-260618 [1feecb3b9b0d]"
+    type: ss
+    server: 98.98.79.198
+    port: 8080
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    udp: true
+  - name: "🇫🇷FR_23|5.3MB/s|M003-260806 [20b4c3d9aa40]"
+    type: ss
+    server: 79.137.99.183
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "🇺🇸US_129|826KB/s|P002-260618 [227464e6f2f6]"
+    type: http
+    server: webdrone.club
+    port: 443
+    password: None
+    tls: true
+    udp: true
+  - name: "🇺🇸US_41|800KB/s|R002-260618 [2281ed7d6fa2]"
+    type: http
+    server: fullmanfirm.icu
+    port: 443
+    tls: true
+    udp: true
+  - name: "🇮🇳IN_20|226KB/s|M003-260806 [22a10b34693d]"
+    type: vless
+    server: 147.93.171.8
     port: 8443
-    password: trojan
+    uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+    tls: true
+    client-fingerprint: firefox
+    udp: true
+  - name: "🇺🇸US_97|1.4MB/s|M003-260806 [22a28303568f]"
+    type: ss
+    server: 38.22.17.214
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "🇸🇬SG_36|366KB/s|A004-260618 [22cc2ffa2692]"
+    type: vless
+    server: 139.162.27.96
+    port: 2096
+    uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
+    tls: true
+    client-fingerprint: chrome
+    udp: true
+  - name: "🇿🇦ZA_1|837KB/s|A004-260618 [237859a25227]"
+    type: ss
+    server: 102.133.165.160
+    port: 16233
+    cipher: chacha20-ietf-poly1305
+    password: Xsy8Ox4yOV3xLlpxtjzs3X
+    udp: true
+  - name: "🇺🇸US_367|1.2MB/s|K001-260618 [238480393fde]"
+    type: vmess
+    server: 162.251.61.46
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇺🇸US_9|751KB/s|R002-260618 [238bfb50e0f1]"
+    type: http
+    server: efr-marktplatz.club
+    port: 443
+    tls: true
+    udp: true
+  - name: "🇵🇱PL_17|544KB/s|M003-260806 [2400d66d275e]"
+    type: vless
+    server: 188.225.33.67
+    port: 443
+    uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+    tls: true
+    client-fingerprint: firefox
+    udp: true
+  - name: "🇸🇬SG_18|1007KB/s|A004-260618 [2457efb08606]"
+    type: vmess
+    server: ww11.levikogjgfdd.ir
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇺🇸US_149|1.1MB/s|K001-260618 [2467b16c9a21]"
+    type: vmess
+    server: 172.111.36.147
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇨🇭CH_22|136KB/s|M003-260806 [2539ed8f4a12]"
+    type: ss
+    server: leviko-ch5965.shopingggg.ir
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "🇺🇸US_397|1.8MB/s|A004-260618 [263395b13258]"
+    type: ss
+    server: 37.19.198.244
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: "🇺🇸US_470|1.3MB/s [266d7192a8f3]"
+    type: ss
+    server: 198.98.53.130
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+    udp: true
+  - name: "🇸🇬SG_59|730KB/s|A004-260618 [2689d32b734a]"
+    type: vless
+    server: support.zoom.us
+    port: 8080
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    udp: true
+  - name: "🇬🇧GB_4|6.9MB/s|A004-260618 [26d98d3c25a4]"
+    type: ss
+    server: 158.173.24.73
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: "🇩🇪DE_33|4.1MB/s|K001-260618 [27d93ee24a58]"
+    type: vmess
+    server: 193.108.119.87
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    udp: true
+  - name: "🇨🇭CH_19|3.1MB/s|C001-260618 [27e44df2ba70]"
+    type: vmess
+    server: 179.43.140.24
+    port: 42831
+    uuid: a925a98c-ad7a-40c6-9fdf-130a1de69416
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: "🇳🇱NL_74|8.2MB/s [290d7b07ba17]"
+    type: ss
+    server: 82.38.31.191
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "🇺🇸US_353|501KB/s|K001-260618 [2910de5cbda3]"
+    type: vmess
+    server: 162.251.60.97
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
     udp: true
 
 proxy-groups:
@@ -398,18 +385,18 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
-    proxies: ["防范境外势力渗透", "香港", "D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_639f409e", "🇫🇷FR_60|1.2MB/s|A001-260618 [d1a28986a58e]", "香港 (2)", "香港 (6)", "🇰🇷KR_6|455KB/s|R002-260618 [08a8f2288c56]", "🇺🇸US_600|785KB/s|F003-260618 [582dd38e0e8d]", "🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]", "🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]", "美国 (9)", "🇰🇷KR_37|496KB/s|S001-260618 [6732fb1e09ef]", "🇺🇸_美国 (3) (2)", "🇯🇵JP_81|336KB/s|F003-260618 [fc653d43f7fd]", "🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]", "🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]", "🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]", "🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]", "🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]", "🇺🇸_US_美国_IPV4 (8)", "🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]", "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]", "🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]", "🇫🇷FR_169|3.8MB/s [96a1d99bf50d]", "🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]", "🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]", "🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]", "@DeltaKroneckerGithub_3021_IPV4", "🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]", "🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]", "🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]", "🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]", "🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]", "🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]", "🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]", "🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]", "🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]", "🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]", "🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]", "❓Other_14|610KB/s|M003-260806 [eb83a87782eb]", "🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]", "🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]", "🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]", "🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]", "🇯🇵JP_80|461KB/s|F003-260618 [29269b3f8bd2]", "🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]", "🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]", "🇭🇰HK_2|4.4MB/s", "🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]", "🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]"]
+    proxies: ["防范境外势力渗透", "🇫🇷FR_63|990KB/s|F003-260618 [125302a6243b]", "🇺🇸US_210|1.1MB/s|K001-260618 [1470d718aa9c]", "🇵🇱PL_9|2.3MB/s|A004-260618 [147183be093b]", "🇵🇱PL_10|2.3MB/s|A004-260618 [147f2504f722]", "🇳🇱NL_46|7.7MB/s|A003-260618 [14d994c4b1df]", "🇫🇮FI_1|362KB/s|S004-260618 [153529a4ec05]", "🇧🇬BG_8|1.3MB/s|A004-260618 [158ce6b774cf]", "🇳🇱NL_133|4.4MB/s|B007-260618 [169de4f1955c]", "🇳🇱NL_116|3.2MB/s|M003-260806 [16acd5085652]", "🇺🇸US_68|1.8MB/s|A004-260618 [16f4c5e97fb4]", "🇯🇵JP_26|238KB/s|M003-260806 [16faf0f42192]", "🇫🇷FR_66|2.2MB/s|B007-260618 [16fbc660c2c2]", "🇺🇸US_399|960KB/s|K001-260618 [1748c0177ca3]", "🇳🇱NL_117|3.4MB/s|B007-260618 [17d40f4e692d]", "🇺🇸US_238|1.2MB/s|A004-260618 [18341515ef8e]", "🇧🇬BG_2|2.6MB/s|A004-260618 [19fba271d84f]", "🇳🇱NL_99|84KB/s|B007-260618 [1b14feb3c364]", "🇺🇸US_44|856KB/s|A004-260618 [1b7912caedd7]", "🇫🇷FR_62|3.5MB/s|K001-260618 [1c272896dc0a]", "🇨🇦CA_10|1.4MB/s|A004-260618 [1c6aadddc109]", "🇺🇸US_520|1.6MB/s|M003-260806 [1cdac274ece2]", "🇺🇸US_226|1.1MB/s|K001-260618 [1e4238ca5cf9]", "🇺🇸US_49|394KB/s|R002-260618 [1ebc3aabf01f]", "🇳🇱NL_53|6.9MB/s|A004-260618 [1f63e37341ce]", "🇩🇪DE_46|1.3MB/s|B007-260618 [1f82b6bffd55]", "🇺🇸US_177|1.1MB/s|A001-260618 [1fae46468fbb]", "🇳🇱NL_150|758KB/s|M003-260806 [1fb265b9ab6e]", "🇺🇸US_66|1.7MB/s|A004-260618 [1feecb3b9b0d]", "🇫🇷FR_23|5.3MB/s|M003-260806 [20b4c3d9aa40]", "🇺🇸US_129|826KB/s|P002-260618 [227464e6f2f6]", "🇺🇸US_41|800KB/s|R002-260618 [2281ed7d6fa2]", "🇮🇳IN_20|226KB/s|M003-260806 [22a10b34693d]", "🇺🇸US_97|1.4MB/s|M003-260806 [22a28303568f]", "🇸🇬SG_36|366KB/s|A004-260618 [22cc2ffa2692]", "🇿🇦ZA_1|837KB/s|A004-260618 [237859a25227]", "🇺🇸US_367|1.2MB/s|K001-260618 [238480393fde]", "🇺🇸US_9|751KB/s|R002-260618 [238bfb50e0f1]", "🇵🇱PL_17|544KB/s|M003-260806 [2400d66d275e]", "🇸🇬SG_18|1007KB/s|A004-260618 [2457efb08606]", "🇺🇸US_149|1.1MB/s|K001-260618 [2467b16c9a21]", "🇨🇭CH_22|136KB/s|M003-260806 [2539ed8f4a12]", "🇺🇸US_397|1.8MB/s|A004-260618 [263395b13258]", "🇺🇸US_470|1.3MB/s [266d7192a8f3]", "🇸🇬SG_59|730KB/s|A004-260618 [2689d32b734a]", "🇬🇧GB_4|6.9MB/s|A004-260618 [26d98d3c25a4]", "🇩🇪DE_33|4.1MB/s|K001-260618 [27d93ee24a58]", "🇨🇭CH_19|3.1MB/s|C001-260618 [27e44df2ba70]", "🇳🇱NL_74|8.2MB/s [290d7b07ba17]", "🇺🇸US_353|501KB/s|K001-260618 [2910de5cbda3]"]
 
   - name: "PROXY"
     type: select
-    proxies: ["防范境外势力渗透", "香港", "D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_639f409e", "🇫🇷FR_60|1.2MB/s|A001-260618 [d1a28986a58e]", "香港 (2)", "香港 (6)", "🇰🇷KR_6|455KB/s|R002-260618 [08a8f2288c56]", "🇺🇸US_600|785KB/s|F003-260618 [582dd38e0e8d]", "🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]", "🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]", "美国 (9)", "🇰🇷KR_37|496KB/s|S001-260618 [6732fb1e09ef]", "🇺🇸_美国 (3) (2)", "🇯🇵JP_81|336KB/s|F003-260618 [fc653d43f7fd]", "🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]", "🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]", "🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]", "🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]", "🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]", "🇺🇸_US_美国_IPV4 (8)", "🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]", "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]", "🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]", "🇫🇷FR_169|3.8MB/s [96a1d99bf50d]", "🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]", "🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]", "🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]", "@DeltaKroneckerGithub_3021_IPV4", "🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]", "🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]", "🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]", "🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]", "🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]", "🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]", "🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]", "🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]", "🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]", "🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]", "🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]", "❓Other_14|610KB/s|M003-260806 [eb83a87782eb]", "🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]", "🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]", "🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]", "🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]", "🇯🇵JP_80|461KB/s|F003-260618 [29269b3f8bd2]", "🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]", "🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]", "🇭🇰HK_2|4.4MB/s", "🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]", "🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]", "DIRECT"]
+    proxies: ["防范境外势力渗透", "🇫🇷FR_63|990KB/s|F003-260618 [125302a6243b]", "🇺🇸US_210|1.1MB/s|K001-260618 [1470d718aa9c]", "🇵🇱PL_9|2.3MB/s|A004-260618 [147183be093b]", "🇵🇱PL_10|2.3MB/s|A004-260618 [147f2504f722]", "🇳🇱NL_46|7.7MB/s|A003-260618 [14d994c4b1df]", "🇫🇮FI_1|362KB/s|S004-260618 [153529a4ec05]", "🇧🇬BG_8|1.3MB/s|A004-260618 [158ce6b774cf]", "🇳🇱NL_133|4.4MB/s|B007-260618 [169de4f1955c]", "🇳🇱NL_116|3.2MB/s|M003-260806 [16acd5085652]", "🇺🇸US_68|1.8MB/s|A004-260618 [16f4c5e97fb4]", "🇯🇵JP_26|238KB/s|M003-260806 [16faf0f42192]", "🇫🇷FR_66|2.2MB/s|B007-260618 [16fbc660c2c2]", "🇺🇸US_399|960KB/s|K001-260618 [1748c0177ca3]", "🇳🇱NL_117|3.4MB/s|B007-260618 [17d40f4e692d]", "🇺🇸US_238|1.2MB/s|A004-260618 [18341515ef8e]", "🇧🇬BG_2|2.6MB/s|A004-260618 [19fba271d84f]", "🇳🇱NL_99|84KB/s|B007-260618 [1b14feb3c364]", "🇺🇸US_44|856KB/s|A004-260618 [1b7912caedd7]", "🇫🇷FR_62|3.5MB/s|K001-260618 [1c272896dc0a]", "🇨🇦CA_10|1.4MB/s|A004-260618 [1c6aadddc109]", "🇺🇸US_520|1.6MB/s|M003-260806 [1cdac274ece2]", "🇺🇸US_226|1.1MB/s|K001-260618 [1e4238ca5cf9]", "🇺🇸US_49|394KB/s|R002-260618 [1ebc3aabf01f]", "🇳🇱NL_53|6.9MB/s|A004-260618 [1f63e37341ce]", "🇩🇪DE_46|1.3MB/s|B007-260618 [1f82b6bffd55]", "🇺🇸US_177|1.1MB/s|A001-260618 [1fae46468fbb]", "🇳🇱NL_150|758KB/s|M003-260806 [1fb265b9ab6e]", "🇺🇸US_66|1.7MB/s|A004-260618 [1feecb3b9b0d]", "🇫🇷FR_23|5.3MB/s|M003-260806 [20b4c3d9aa40]", "🇺🇸US_129|826KB/s|P002-260618 [227464e6f2f6]", "🇺🇸US_41|800KB/s|R002-260618 [2281ed7d6fa2]", "🇮🇳IN_20|226KB/s|M003-260806 [22a10b34693d]", "🇺🇸US_97|1.4MB/s|M003-260806 [22a28303568f]", "🇸🇬SG_36|366KB/s|A004-260618 [22cc2ffa2692]", "🇿🇦ZA_1|837KB/s|A004-260618 [237859a25227]", "🇺🇸US_367|1.2MB/s|K001-260618 [238480393fde]", "🇺🇸US_9|751KB/s|R002-260618 [238bfb50e0f1]", "🇵🇱PL_17|544KB/s|M003-260806 [2400d66d275e]", "🇸🇬SG_18|1007KB/s|A004-260618 [2457efb08606]", "🇺🇸US_149|1.1MB/s|K001-260618 [2467b16c9a21]", "🇨🇭CH_22|136KB/s|M003-260806 [2539ed8f4a12]", "🇺🇸US_397|1.8MB/s|A004-260618 [263395b13258]", "🇺🇸US_470|1.3MB/s [266d7192a8f3]", "🇸🇬SG_59|730KB/s|A004-260618 [2689d32b734a]", "🇬🇧GB_4|6.9MB/s|A004-260618 [26d98d3c25a4]", "🇩🇪DE_33|4.1MB/s|K001-260618 [27d93ee24a58]", "🇨🇭CH_19|3.1MB/s|C001-260618 [27e44df2ba70]", "🇳🇱NL_74|8.2MB/s [290d7b07ba17]", "🇺🇸US_353|501KB/s|K001-260618 [2910de5cbda3]", "DIRECT"]
 
   - name: "AUTO-BALANCE"
     type: load-balance
     strategy: round-robin
     url: http://www.gstatic.com/generate_204
     interval: 300
-    proxies: ["防范境外势力渗透", "香港", "D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_639f409e", "🇫🇷FR_60|1.2MB/s|A001-260618 [d1a28986a58e]", "香港 (2)", "香港 (6)", "🇰🇷KR_6|455KB/s|R002-260618 [08a8f2288c56]", "🇺🇸US_600|785KB/s|F003-260618 [582dd38e0e8d]", "🇫🇷FR_214|548KB/s|M003-260806 [8a63a189419b]", "🇫🇷FR_176|1.3MB/s|S001-260618 [598996a3b486]", "美国 (9)", "🇰🇷KR_37|496KB/s|S001-260618 [6732fb1e09ef]", "🇺🇸_美国 (3) (2)", "🇯🇵JP_81|336KB/s|F003-260618 [fc653d43f7fd]", "🇺🇸US_528|592KB/s|M003-260806 [eca2dc075787]", "🇺🇸US_474|72KB/s|M003-260806 [cd65f301dd08]", "🇫🇷FR_98|593KB/s|C002-260622 [98c77be1ae1f]", "🇫🇷FR_178|1.0MB/s|M003-260806 [acc2df71a7dd]", "🇫🇷FR_143|1.1MB/s|M003-260806 [afbdd36e9bde]", "🇺🇸_US_美国_IPV4 (8)", "🇬🇧GB_74|630KB/s|M003-260806 [3ecd119ce34c]", "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]", "🇫🇷FR_189|1.0MB/s|M003-260806 [924c8787a252]", "🇫🇷FR_169|3.8MB/s [96a1d99bf50d]", "🇫🇷FR_362|5.0MB/s|C002-260622 [b4f5882bd7ab]", "🇫🇷FR_167|983KB/s|M003-260806 [e88b48b7094f]", "🇫🇷FR_227|1.4MB/s|M003-260806 [fc6f842a8aa8]", "@DeltaKroneckerGithub_3021_IPV4", "🇫🇷FR_271|981KB/s|M003-260806 [2094ba8c0f4a]", "🇫🇷FR_333|2.4MB/s|C002-260622 [561a35d488c4]", "🇫🇷FR_62|804KB/s|A004-260618 [7379c3bd2913]", "🇬🇧GB_73|169KB/s|M003-260806 [ca06c28cb180]", "🇫🇷FR_52|1006KB/s|S001-260618 [db3c93d2ce7c]", "🇫🇷FR_69|4.4MB/s|K001-260618 [fb4efa1ba0fc]", "🇫🇷FR_72|4.4MB/s|B004-260618 [64ffa321cde1]", "🇫🇷FR_130|1.2MB/s|T001-260618 [76d92ddcc754]", "🇫🇷FR_173|4.4MB/s|S004-260618 [81d4ee663566]", "🇫🇷FR_121|892KB/s|M003-260806 [9c9eb11d04e3]", "🇯🇵JP_82|447KB/s|F003-260618 [cd546b88c918]", "❓Other_14|610KB/s|M003-260806 [eb83a87782eb]", "🇫🇷FR_358|944KB/s|C002-260622 [091ff0186e6e]", "🇺🇸US_598|718KB/s|F003-260618 [0a5a9702d842]", "🇫🇷FR_134|712KB/s|M003-260806 [17dc4d29d1c7]", "🇫🇷FR_224|602KB/s|M003-260806 [27ba8e77f9b9]", "🇯🇵JP_80|461KB/s|F003-260618 [29269b3f8bd2]", "🇫🇷FR_308|2.1MB/s|M003-260806 [30c1cd10db19]", "🇫🇷FR_34|493KB/s|C001-260618 [b48560ddfd63]", "🇭🇰HK_2|4.4MB/s", "🇭🇰HK_89|252KB/s|C001-260618 [7ea9ee7c0302]", "🇫🇷FR_131|486KB/s|C001-260618 [091ca011cff3]"]
+    proxies: ["防范境外势力渗透", "🇫🇷FR_63|990KB/s|F003-260618 [125302a6243b]", "🇺🇸US_210|1.1MB/s|K001-260618 [1470d718aa9c]", "🇵🇱PL_9|2.3MB/s|A004-260618 [147183be093b]", "🇵🇱PL_10|2.3MB/s|A004-260618 [147f2504f722]", "🇳🇱NL_46|7.7MB/s|A003-260618 [14d994c4b1df]", "🇫🇮FI_1|362KB/s|S004-260618 [153529a4ec05]", "🇧🇬BG_8|1.3MB/s|A004-260618 [158ce6b774cf]", "🇳🇱NL_133|4.4MB/s|B007-260618 [169de4f1955c]", "🇳🇱NL_116|3.2MB/s|M003-260806 [16acd5085652]", "🇺🇸US_68|1.8MB/s|A004-260618 [16f4c5e97fb4]", "🇯🇵JP_26|238KB/s|M003-260806 [16faf0f42192]", "🇫🇷FR_66|2.2MB/s|B007-260618 [16fbc660c2c2]", "🇺🇸US_399|960KB/s|K001-260618 [1748c0177ca3]", "🇳🇱NL_117|3.4MB/s|B007-260618 [17d40f4e692d]", "🇺🇸US_238|1.2MB/s|A004-260618 [18341515ef8e]", "🇧🇬BG_2|2.6MB/s|A004-260618 [19fba271d84f]", "🇳🇱NL_99|84KB/s|B007-260618 [1b14feb3c364]", "🇺🇸US_44|856KB/s|A004-260618 [1b7912caedd7]", "🇫🇷FR_62|3.5MB/s|K001-260618 [1c272896dc0a]", "🇨🇦CA_10|1.4MB/s|A004-260618 [1c6aadddc109]", "🇺🇸US_520|1.6MB/s|M003-260806 [1cdac274ece2]", "🇺🇸US_226|1.1MB/s|K001-260618 [1e4238ca5cf9]", "🇺🇸US_49|394KB/s|R002-260618 [1ebc3aabf01f]", "🇳🇱NL_53|6.9MB/s|A004-260618 [1f63e37341ce]", "🇩🇪DE_46|1.3MB/s|B007-260618 [1f82b6bffd55]", "🇺🇸US_177|1.1MB/s|A001-260618 [1fae46468fbb]", "🇳🇱NL_150|758KB/s|M003-260806 [1fb265b9ab6e]", "🇺🇸US_66|1.7MB/s|A004-260618 [1feecb3b9b0d]", "🇫🇷FR_23|5.3MB/s|M003-260806 [20b4c3d9aa40]", "🇺🇸US_129|826KB/s|P002-260618 [227464e6f2f6]", "🇺🇸US_41|800KB/s|R002-260618 [2281ed7d6fa2]", "🇮🇳IN_20|226KB/s|M003-260806 [22a10b34693d]", "🇺🇸US_97|1.4MB/s|M003-260806 [22a28303568f]", "🇸🇬SG_36|366KB/s|A004-260618 [22cc2ffa2692]", "🇿🇦ZA_1|837KB/s|A004-260618 [237859a25227]", "🇺🇸US_367|1.2MB/s|K001-260618 [238480393fde]", "🇺🇸US_9|751KB/s|R002-260618 [238bfb50e0f1]", "🇵🇱PL_17|544KB/s|M003-260806 [2400d66d275e]", "🇸🇬SG_18|1007KB/s|A004-260618 [2457efb08606]", "🇺🇸US_149|1.1MB/s|K001-260618 [2467b16c9a21]", "🇨🇭CH_22|136KB/s|M003-260806 [2539ed8f4a12]", "🇺🇸US_397|1.8MB/s|A004-260618 [263395b13258]", "🇺🇸US_470|1.3MB/s [266d7192a8f3]", "🇸🇬SG_59|730KB/s|A004-260618 [2689d32b734a]", "🇬🇧GB_4|6.9MB/s|A004-260618 [26d98d3c25a4]", "🇩🇪DE_33|4.1MB/s|K001-260618 [27d93ee24a58]", "🇨🇭CH_19|3.1MB/s|C001-260618 [27e44df2ba70]", "🇳🇱NL_74|8.2MB/s [290d7b07ba17]", "🇺🇸US_353|501KB/s|K001-260618 [2910de5cbda3]"]
 
 rules:
   - DOMAIN-SUFFIX,local,DIRECT
